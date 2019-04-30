@@ -30,7 +30,7 @@ The goal of design page are:
 ## 4. Risk Management
 ***
 | Sort by priority | Description of risk | Owner | Possible Impact | (%) Prob | Impact (L,M,H,VH) | Risk Code | Mitigation Plan / Contingency Plan |
-| :---------------- | :------------------- | :----- | :--------------- | :-------- | :----------------- | :--------- | :--------------------------------- |
+| ---------------- | :------------------- | :----- | :--------------- | :-------- | :----------------- | :--------- | :--------------------------------- |
 | 1 |  All the programmers are not familiar with the framework | All Programmers | Before working, all the developers will have to learn the framework which will be used. That may take some time and will cause a delay with some tasks | 90% | VH | RED | All programmers will learn the framework by themselves and use the framework`s documentation |
 | 2 |  The client will want to add some features during the code writing | Saar Weitzman (PO) | Depending on the number of requests and their complexity - reasonable requests should not create a problem, and complicated requests may create a tight schedule and may cause a delay  | 80% | M | ORANGE | Before starting the project we will ask you for all the features that the customer is interested in. |
 | 3 | Disproportional requirements | All Programmers | Can cause delays,  slow and inefficient work, and frustration among developers | 60% | H | ORANGE | Consider client's requierments and if needed decline. |
