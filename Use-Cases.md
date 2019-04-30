@@ -1,1 +1,1 @@
-![Use Case](https://imgur.com/i9XMxws)
+![](https://i.imgur.com/i9XMxws.jpg)
