@@ -1,6 +1,9 @@
 # SDS - Software Design Specification
+
 ***
+
 ## 1. Main Product Features & Use Cases
+
 ***
 ### Introduction Document Goals
 According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
@@ -26,9 +29,25 @@ The goal of design page are:
 | 5 | Chat Entrance | This use case describes the option to get in the chat of the website. |
 | 6 | Tell your story | This use case describes the option to get the "Information about the association" page. |
 | 7 | Information about the association and the phenomenon | This use case describes how does a client can share hers/his story with other people through the website. |
+
 ***
-## 4. Risk Management
+
+## 2. Architecture Diagrams
+
 ***
+
+## 3. Class/Object Diagrams
+
+***
+
+## 4. Persistence
+
+***
+
+## 5. Risk Management
+
+***
+
 | Sort by priority | Description of risk | Owner | Possible Impact | (%) Prob | Impact (L,M,H,VH) | Risk Code | Mitigation Plan / Contingency Plan |
 | ---------------- | ------------------- | ----- | --------------- | -------- | ----------------- | --------- | --------------------------------- |
 | 1 |  All the programmers are not familiar with the framework | All Programmers | Before working, all the developers will have to learn the framework which will be used. That may take some time and will cause a delay with some tasks | 90% | VH | ![](https://cdn11.bigcommerce.com/s-hfhomm5/images/stencil/1280x1280/products/180/451/Solid_Red_Sized__25214.1507754519.jpg?c=2&imbypass=on) | All programmers will learn the framework by themselves and use the framework`s documentation |
