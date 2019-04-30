@@ -26,3 +26,8 @@ The goal of design page are:
 | 5 | Chat Entrance | This use case describes the option to get in the chat of the website. |
 | 6 | Tell your story | This use case describes the option to get the "Information about the association" page. |
 | 7 | Information about the association and the phenomenon | This use case describes how does a client can share hers/his story with other people through the website. |
+***
+## 4. Risk Management
+***
+| Sort by priority | Description of risk | Owner | Possible Impact | (%) Prob | Impact (L,M,H,VH) | Risk Code | Mitigation Plan / Contingency Plan |
+| ---------------- | ------------------- | ----- | --------------- | -------- | ----------------- | --------- | --------------------------------- |
