@@ -15,3 +15,5 @@ The goal of design page are:
 * Save coding cumbersome
 * Realizing preparation clearly code
 * Focus on the developments we should think about in advance, before we start coding.
+
+### Use Cases
