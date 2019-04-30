@@ -6,7 +6,7 @@
 
 ***
 ### Introduction Document Goals
-According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
+According to the use cases we described on the Use Case page before, we'll build a guideline scheme for our project.
 
 This Document will describe the system architecture.
 
