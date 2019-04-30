@@ -21,4 +21,4 @@
 ***
 The project provides a website for the association. the main goal of the website is a real-time chat with a human response for victims.
 the website also includes information about the organization, reference for donations, statics about the phenomenon, and events calendar.
-the actors are the organization's admin, the victims, donors andSupport Reps.
+the actors are the organization's admin, the victims, donors and Support Reps.
