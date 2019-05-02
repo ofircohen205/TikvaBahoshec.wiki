@@ -44,6 +44,17 @@ The goal of design page are:
 
 ## 4. Persistence
 
+All the data will be saved on Firebase Database. Data store structure:
+* /ChatRooms/ will store the SupportRep ID, ChatRoomID and a collection of the messages.
+* /SupportReps/ will store the SupportRep ID of all SupportRep.
+* /Calender/ will store the calender that will be presented in the events page to let the admin modify them.
+* /Stories/ will store the stories that will be presented in the stories page to let the admin modify them.
+
+All the files will be saved on Firebase Storage. Files store structure:
+* /assets/picutres will store the pictures that will be presented in the home page to let the admin modify them.
+
+Firebase Auth will store any connection between a user and a possible nickname for it.
+
 ***
 
 ## 5. Risk Management
