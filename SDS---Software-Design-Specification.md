@@ -40,6 +40,8 @@ The goal of design page are:
 
 ## 3. Class/Object Diagrams
 
+![](https://i.imgur.com/yxpbfnQ.jpg)
+
 ***
 
 ## 4. Persistence
