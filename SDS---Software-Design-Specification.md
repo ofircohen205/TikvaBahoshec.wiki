@@ -34,7 +34,7 @@ The goal of design page are:
 
 ## 2. Architecture Diagrams
 
-![](https://imgur.com/pM7Oumm)
+![](https://i.imgur.com/pM7Oumm.jpg)
 
 ***
 
