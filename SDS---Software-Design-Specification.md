@@ -38,9 +38,9 @@ The goal of design page are:
 
 ***
 
-## 3. Class/Object Diagrams
+## 3. Class Diagrams
 
-![](https://i.imgur.com/yxpbfnQ.jpg)
+![](https://i.imgur.com/JjkDmR0.jpg)
 
 ***
 
