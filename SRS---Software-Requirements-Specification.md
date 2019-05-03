@@ -8,8 +8,7 @@
 | B5 | Reliability – the website won't crash often. | Non-Functional | Web Entrance |
 | C1 | The number of clicks to enter the chat will not be over 3 clicks. | Functional | Chat Entrance |
 | C2 | When a client is entering the chat, a notification message will be sent to the support rep and admin up to 5 seconds. | Functional | Chat Entrance |
-| C3 | After the client presses the ‘enter chat’ button he will have a form where he can enter his name, age and location (if he/she want to).
-If he/she doesn’t want to enter details he/she enter anonymously.
+| C3 | After the client presses the ‘enter chat’ button he will have a form where he can enter his name, age and location (if he/she want to). If he/she doesn’t want to enter details he/she enter anonymously.
  | Functional | Chat Entrance |
 | C4 | User-friendly interface – the user will be able to detect the buttons in the landing page. | Non-Functional | Chat Entrance |
 | C5 | Availability – the chat will be available 24/7. | Non-Functional | Chat Entrance |
