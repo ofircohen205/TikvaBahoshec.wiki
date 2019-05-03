@@ -36,9 +36,7 @@
 | G8 | When the user will press the ‘ready for chat’ button he will get a notification when a client enters a chat room up to 5 seconds. | Functional | View Profile |
 | G9 | The user will have an option to change password. | Functional | View Profile |
 | G10 | Only the admin has the authority to create/delete a support rep user. To add a new support rep user a new tab with a form will be opened. To remove an existing support rep user, a button ‘delete support rep’ will appear next to the list of the support rep. | Functional | View Profile |
-| G11 | After the admin gets an email that a new story has been written he will enter ‘manage client stories’ via his/her profile. Afterward, the admin will get 2 lists:
-1.the stories that are published.
-2.the stories that haven’t been published yet (waits for approval). After the admin approves the story, he will click on ‘confirm’ and the story will be published.
+| G11 | After the admin gets an email that a new story has been written he will enter ‘manage client stories’ via his/her profile. Afterward, the admin will get 2 lists: 1.the stories that are published. 2.the stories that haven’t been published yet (waits for approval). After the admin approves the story, he will click on ‘confirm’ and the story will be published.
  | Functional | View Profile |
 | G12 | The admin will have access to upload/delete/modify photos that will appear in the about page. | Functional | View Profile |
 | G13 | The admin will have access to upload/delete/modify information about the association that will appear in the about page. | Functional | View Profile |
