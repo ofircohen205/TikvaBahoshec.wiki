@@ -20,25 +20,28 @@
 | D6 | There will be a clear separation between the stories of the clients. | Non-Functional | Tell your story |
 | E1 | A link to JGive website for donation will be presented. | Functional | Donate |
 | E2 | The link to JGive will be visible and clear. | Non-Functional | Donate |
-| F1 |  |  |  |
-| F2 |  |  |  |
-| F3 |  |  |  |
-| F4 |  |  |  |
-| F5 |  |  |  |
-| F6 |  |  |  |
-| G1 |  |  |  |
-| G2 |  |  |  |
-| G3 |  |  |  |
-| G4 |  |  |  |
-| G5 |  |  |  |
-| G6 |  |  |  |
-| G7 |  |  |  |
-| G8 |  |  |  |
-| G9 |  |  |  |
-| G10 |  |  |  |
-| G11 |  |  |  |
-| G12 |  |  |  |
-| G13 |  |  |  |
+| F1 | The login sessions will be expired after 1 hour of no use. | Functional | Login |
+| F2 | To login, the support rep or admin will concatenate the route ‘/login’ to the URL address. | Functional | Login |
+| F3 | The login page will contain ‘username’, ‘password’ and ‘login’ button. | Functional | Login |
+| F4 | After the support rep or admin will press the ‘login’ button he/she will be redirected to their profile page. While he waits, a loading icon will appear. | Functional | Login |
+| F5 | The login connection will be fast and easy to use. | Non-Functional | Login |
+| F6 | If the user forgets the password, he will get an email to reset the password. | Functional | Login |
+| G1 | The user will press ‘view history chats’ button and get a list of chats, sorted from the newest to the oldest, depends on his/her permissions. | Functional | View Profile |
+| G2 | The view history chats list will be easy to read. | Non-Functional | View Profile |
+| G3 | In the user profile a list of clients will be shown. to each client, there will be an ‘edit profile’ button that will open a new tab with a form where the user can modify the update fields. | Functional | View Profile |
+| G4 | The clients' list will be easy to read. | Non-Functional | View Profile |
+| G5 | After the user presses the ‘view history chats’ button he will have the option to search for a specific chat with filters (name, date, location). | Functional | View Profile |
+| G6 | After the user enters the specific filter for searching a chat, a “card” with the results will be displayed clearly. | Non-Functional | View Profile |
+| G7 | The user will have a list of when he logged in. | Functional | View Profile |
+| G8 | When the user will press the ‘ready for chat’ button he will get a notification when a client enters a chat room up to 5 seconds. | Functional | View Profile |
+| G9 | The user will have an option to change password. | Functional | View Profile |
+| G10 | Only the admin has the authority to create/delete a support rep user. To add a new support rep user a new tab with a form will be opened. To remove an existing support rep user, a button ‘delete support rep’ will appear next to the list of the support rep. | Functional | View Profile |
+| G11 | After the admin gets an email that a new story has been written he will enter ‘manage client stories’ via his/her profile. Afterward, the admin will get 2 lists:
+1.the stories that are published.
+2.the stories that haven’t been published yet (waits for approval). After the admin approves the story, he will click on ‘confirm’ and the story will be published.
+ | Functional | View Profile |
+| G12 | The admin will have access to upload/delete/modify photos that will appear in the about page. | Functional | View Profile |
+| G13 | The admin will have access to upload/delete/modify information about the association that will appear in the about page. | Functional | View Profile |
 | I1 |  |  |  |
 | I2 |  |  |  |
 | J1 |  |  |  |
