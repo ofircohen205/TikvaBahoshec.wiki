@@ -12,14 +12,14 @@
 | C4 | User-friendly interface – the user will be able to detect the buttons in the landing page. | Non-Functional | Chat Entrance |
 | C5 | Availability – the chat will be available 24/7. | Non-Functional | Chat Entrance |
 | C6 | Reliability – the chat won't crash often. | Non-Functional | Chat Entrance |
-| D1 |  |  |  |
-| D2 |  |  |  |
-| D3 |  |  |  |
-| D4 |  |  |  |
-| D5 |  |  |  |
-| D6 |  |  |  |
-| E1 |  |  |  |
-| E2 |  |  |  |
+| D1 | The client will write the story in a text input. | Functional | Tell your story |
+| D2 | When the client finishes writing the story, he will press the “send” button. | Functional | Tell your story |
+| D3 | After the client sends the story, the admin gets an email message that a new story has been sent. | Functional | Tell your story |
+| D4 | The stories of the clients will be ordered by date (from the newest to the oldest). | Functional | Tell your story |
+| D5 | User-friendly interface - the text input will be easy to use. | Non-Functional | Tell your story |
+| D6 | There will be a clear separation between the stories of the clients. | Non-Functional | Tell your story |
+| E1 | A link to JGive website for donation will be presented. | Functional | Donate |
+| E2 | The link to JGive will be visible and clear. | Non-Functional | Donate |
 | F1 |  |  |  |
 | F2 |  |  |  |
 | F3 |  |  |  |
