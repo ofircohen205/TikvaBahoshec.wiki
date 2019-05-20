@@ -49,7 +49,7 @@ All the data will be saved on Firebase Database. Data store structure:
 * /Stories/ will store the stories that will be presented in the stories page to let the admin modify them.
 
 All the files will be saved on Firebase Storage. Files store structure:
-* /assets/pictures will store the pictures that will be presented on the home page to let the admin modify them.
+* /assets/images will store the pictures that will be presented on the home page to let the admin modify them.
 
 Firebase Auth will store any connection between a user and a possible nickname for it.
 
