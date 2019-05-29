@@ -5,13 +5,13 @@
 | B2 | The number of clicks to enter the website will not be over 3 clicks. | Functional | Web Entrance |
 | B3 | User-friendly interface – the user will be able to detect the buttons in the landing page. | Non-Functional | Web Entrance |
 | B4 | Availability – the website will be available 24/7. | Non-Functional | Web Entrance |
-| B5 | Reliability – the website won't crash often. | Non-Functional | Web Entrance |
+| B5 | Reliability – the website will face over 10K/day entrances or more. | Non-Functional | Web Entrance |
 | C1 | The number of clicks to enter the chat will not be over 3 clicks. | Functional | Chat Entrance |
 | C2 | When a client is entering the chat, a notification message will be sent to the support rep and admin up to 5 seconds. | Functional | Chat Entrance |
 | C3 | After the client presses the ‘enter chat’ button he will have a form where he can enter his name, age and location (if he/she want to).<br>If he/she doesn’t want to enter details he/she enter anonymously. | Functional | Chat Entrance |
-| C4 | User-friendly interface – the user will be able to detect the buttons in the landing page. | Non-Functional | Chat Entrance |
+| C4 | User-friendly interface – the user (client or donor) will be able to detect which activity he wishes to do on the website. for example - if a client wishes to enter a chat room he will see a large area where the button to enter the chat room will be presented | Non-Functional | Chat Entrance |
 | C5 | Availability – the chat will be available 24/7. | Non-Functional | Chat Entrance |
-| C6 | Reliability – the chat won't crash often. | Non-Functional | Chat Entrance |
+| C6 | Reliability – the website will face over 10K/day entrances or more | Non-Functional | Chat Entrance |
 | D1 | The client will write the story in a text input. | Functional | Tell your story |
 | D2 | When the client finishes writing the story, he will press the “send” button. | Functional | Tell your story |
 | D3 | After the client sends the story, the admin gets an email message that a new story has been sent. | Functional | Tell your story |
