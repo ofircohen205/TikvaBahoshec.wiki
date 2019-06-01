@@ -3,9 +3,8 @@
 | A1 | The website shall be supported by these browsers: Chrome, Edge, Safari, and Firefox. | Functional | Web Design |
 | B1 | The landing page will contain only 2 buttons – "enter chat" and "enter website". | Functional | Web Design |
 | B2 | The number of clicks to enter the website will not be over 3 clicks. | Functional | Web Entrance |
-| B3 | User-friendly interface – the user will be able to detect the buttons in the landing page. | Non-Functional | Web Entrance |
-| B4 | Availability – the website will be available 24/7. | Non-Functional | Web Entrance |
-| B5 | Reliability – the website will face over 10K/day entrances or more. | Non-Functional | Web Entrance |
+| B3 | Availability – the website will be available 24/7. | Non-Functional | Web Entrance |
+| B4 | Reliability – the website will face over 10K/day entrances or more. | Non-Functional | Web Entrance |
 | C1 | The number of clicks to enter the chat will not be over 3 clicks. | Functional | Chat Entrance |
 | C2 | When a client is entering the chat, a notification message will be sent to the support rep and admin up to 5 seconds. | Functional | Chat Entrance |
 | C3 | After the client presses the ‘enter chat’ button he will have a form where he can enter his name, age and location (if he/she want to).<br>If he/she doesn’t want to enter details he/she enter anonymously. | Functional | Chat Entrance |
