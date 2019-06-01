@@ -44,4 +44,4 @@
 | J2 | In chatting, the color of the support rep name will be in another color than the client. | Non-Functional | Chatting |
 | J3 | The support rep/admin must be logged in and available to chat (via ‘ready to chat’ button) to chat with a client. | Functional | Chatting |
 | J4 | The support rep/admin must create a client profile at the end of the chat via ‘create profile’ button. | Functional | Chatting
-| J5 | Create profile will include: chat id, Full name, age, location and a summary of the chat.<br>the profile will be connected to the chat with the chat id. when the support rep presses ‘Finish’ the profile will be stored in the DB. | Functional | Chatting
+| J5 | Create profile will include: chat id, Full name, age, location and a summary of the chat.<br> the profile will be connected to the chat with the chat id. when the support rep presses ‘Finish’ the profile will be stored in the DB. | Functional | Chatting
