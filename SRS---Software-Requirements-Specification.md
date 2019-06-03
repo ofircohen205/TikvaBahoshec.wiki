@@ -23,8 +23,7 @@
 | F2 | To login, the support rep or admin will concatenate the route ‘/login’ to the URL address. | Functional | Login |
 | F3 | The login page will contain ‘username’, ‘password’ and ‘login’ button. | Functional | Login |
 | F4 | After the support rep or admin will press the ‘login’ button he/she will be redirected to their profile page. While he waits, a loading icon will appear. | Functional | Login |
-| F5 | The login connection will be fast and easy to use. | Non-Functional | Login |
-| F6 | If the user forgets the password, he will get an email to reset the password. | Functional | Login |
+| F5 | If the user forgets the password, he will get an email to reset the password. | Functional | Login |
 | G1 | The user will press ‘view history chats’ button and get a list of chats, sorted from the newest to the oldest, depends on his/her permissions. | Functional | View Profile |
 | G2 | The view history chats list will be easy to read. | Non-Functional | View Profile |
 | G3 | In the user profile a list of clients will be shown.<br>to each client, there will be an ‘edit profile’ button that will open a new tab with a form where the user can modify the update fields. | Functional | View Profile |
